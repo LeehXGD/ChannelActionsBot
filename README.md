@@ -1,71 +1,71 @@
-FCAlertView
+fishstick
 ============
 
-FCAlertView is a Flat Customizable AlertView, written in Objective C 
+fishstick is a Flat Customizable AlertView, written in Objective C 
 
-[![CI Status](http://img.shields.io/travis/Nima Tahami/FCAlertView.svg?style=flat)](https://travis-ci.org/Nima Tahami/FCAlertView)
-[![Version](https://img.shields.io/cocoapods/v/FCAlertView.svg?style=flat)](http://cocoapods.org/pods/FCAlertView)
-[![License](https://img.shields.io/cocoapods/l/FCAlertView.svg?style=flat)](http://cocoapods.org/pods/FCAlertView)
-[![Platform](https://img.shields.io/cocoapods/p/FCAlertView.svg?style=flat)](http://cocoapods.org/pods/FCAlertView)
+[![CI Status](http://img.shields.io/travis/Nima Tahami/fishstick.svg?style=flat)](https://travis-ci.org/Nima Tahami/fishstick)
+[![Version](https://img.shields.io/cocoapods/v/fishstick.svg?style=flat)](http://cocoapods.org/pods/fishstick)
+[![License](https://img.shields.io/cocoapods/l/fishstick.svg?style=flat)](http://cocoapods.org/pods/fishstick)
+[![Platform](https://img.shields.io/cocoapods/p/fishstick.svg?style=flat)](http://cocoapods.org/pods/fishstick)
 
-![Logo](https://github.com/nimati/FCAlertView/blob/master/Images/ScreenShots/RepoLogo2.png)
+![Logo](https://github.com/nimati/fishstick/blob/master/Images/ScreenShots/RepoLogo2.png)
 
-![BackgroundImage](https://github.com/nimati/FCAlertView/blob/master/Images/ScreenShots/ScreenShot.png)
-![BackgroundImage](https://github.com/nimati/FCAlertView/blob/master/Images/ScreenShots/ScreenShot2.png) 
-![BackgroundImage](https://github.com/nimati/FCAlertView/blob/master/Images/ScreenShots/ScreenShot3.png) 
-![BackgroundImage](https://github.com/nimati/FCAlertView/blob/master/Images/ScreenShots/ScreenShot4.png) 
-![BackgroundImage](https://github.com/nimati/FCAlertView/blob/master/Images/ScreenShots/ScreenShot5.png)
-![BackgroundImage](https://github.com/nimati/FCAlertView/blob/master/Images/ScreenShots/ScreenShot6.png)
+![BackgroundImage](https://github.com/nimati/fishstick/blob/master/Images/ScreenShots/ScreenShot.png)
+![BackgroundImage](https://github.com/nimati/fishstick/blob/master/Images/ScreenShots/ScreenShot2.png) 
+![BackgroundImage](https://github.com/nimati/fishstick/blob/master/Images/ScreenShots/ScreenShot3.png) 
+![BackgroundImage](https://github.com/nimati/fishstick/blob/master/Images/ScreenShots/ScreenShot4.png) 
+![BackgroundImage](https://github.com/nimati/fishstick/blob/master/Images/ScreenShots/ScreenShot5.png)
+![BackgroundImage](https://github.com/nimati/fishstick/blob/master/Images/ScreenShots/ScreenShot6.png)
 
-## Quick Links
+# fishstick
 
-[1. Swift](https://github.com/nimati/FCAlertView#swift)<br />
-[2. Installation](https://github.com/nimati/FCAlertView#installation)<br />
-[3. Example App](https://github.com/nimati/FCAlertView#example)<br />
-[4. Adding FCAlertView](https://github.com/nimati/FCAlertView#adding-fcalertview)<br />
-[5. Base Customizations](https://github.com/nimati/FCAlertView#base-customizations)<br />
-[6. Extra Customizations](https://github.com/nimati/FCAlertView#extra-customizations)<br />
-[7. New Customizations (after V1.1.0)](https://github.com/nimati/FCAlertView#new-customizations-after-v110)<br />
-[8. Animations](https://github.com/nimati/FCAlertView#animations)<br />
-[9. Adding TextFields](https://github.com/nimati/FCAlertView#adding-textfields)<br />
-[10. Button Actions](https://github.com/nimati/FCAlertView#button-actions)<br />
-[11. Other Helper Methods](https://github.com/nimati/FCAlertView#other-helper-methods)<br />
+[1. Swift](https://github.com/nimati/fishstick#swift)<br />
+[2. Installation](https://github.com/nimati/fishstick#installation)<br />
+[3. Example App](https://github.com/nimati/fishstick#example)<br />
+[4. Adding fishstick](https://github.com/nimati/fishstick#adding-fishstick)<br />
+[5. Base Customizations](https://github.com/nimati/fishstick#base-customizations)<br />
+[6. Extra Customizations](https://github.com/nimati/fishstick#extra-customizations)<br />
+[7. New Customizations (after V1.1.0)](https://github.com/nimati/fishstick#new-customizations-after-v110)<br />
+[8. Animations](https://github.com/nimati/fishstick#animations)<br />
+[9. Adding TextFields](https://github.com/nimati/fishstick#adding-textfields)<br />
+[10. Button Actions](https://github.com/nimati/fishstick#button-actions)<br />
+[11. Other Helper Methods](https://github.com/nimati/fishstick#other-helper-methods)<br />
 
 ##Swift
 
-For the swift version of FCAlertView, [Click Here](https://github.com/k9101/FCAlertView). Credits to [Kris Penney](https://github.com/k9101) for writing the swift library.
+For the swift version of fishstick, [Click Here](https://github.com/k9101/fishstick). Credits to [Kris Penney](https://github.com/k9101) for writing the swift library.
 
 ##Installation
 
 ### Using CocoaPods
 
-FCAlertView is available through [CocoaPods](http://cocoapods.org). To install
+fishstick is available through [CocoaPods](http://cocoapods.org). To install
 it, simply add the following line to your Podfile:
 
 ```ruby
-pod 'FCAlertView'
+pod 'fishstick'
 ```
 
 ### Manually
 
-Clone or Download this Repo. Then simply drag the folder ```FCAlertView``` to your Xcode project. Please make sure to drag the whole folder, which includes assets needed for some alert types.
+Clone or Download this Repo. Then simply drag the folder ```fishstick``` to your Xcode project. Please make sure to drag the whole folder, which includes assets needed for some alert types.
 
 ## Example
 
-FCAlertView comes with an example app that you can use to try out all of the customizations below. It's recommended that you go through all of the docs before using the example app. To use the example app, clone or download FCAlertView, open and run ```Example/FCAlertView.xcworkspace```.
+fishstick comes with an example app that you can use to try out all of the customizations below. It's recommended that you go through all of the docs before using the example app. To use the example app, clone or download fishstick, open and run ```Example/fishstick.xcworkspace```.
 
-## Adding FCAlertView
+## Adding fishstick
 
 Start by adding the following to your desired View Controller:
 
 ```Objective-C
-#import "FCAlertView.h"
+#import "fishstick.h"
 ```
 
-### Presenting an FCAlertView
+### Presenting an fishstick
 
 ```Objective-C
-FCAlertView *alert = [[FCAlertView alloc] init];
+fishstick *alert = [[fishstick alloc] init];
 	
 [alert showAlertInView:self
              withTitle:@"Alert Title"
@@ -78,7 +78,7 @@ FCAlertView *alert = [[FCAlertView alloc] init];
 
 ### Showing Options
 
-You can also present your FCAlertView using the following:
+You can also present your fishstick using the following:
 
 #### By Selecting a specific UIWindow
 
@@ -107,9 +107,9 @@ This method will also bring your alert to the front so that keyboard or any othe
 
 - **Title (NSString):** You can leave the Title as ```nil``` or Give it an ```NSString```.
 
-- **Subtitle (NSString):** FCAlertView always requires a subtitle, even if you want just a few words, add it here instead of the title (then leave the title as nil). *Take a look at [this screenshot for an example](https://github.com/nimati/FCAlertView/blob/master/Images/ScreenShots/ScreenShot2.png)*.
+- **Subtitle (NSString):** fishstick always requires a subtitle, even if you want just a few words, add it here instead of the title (then leave the title as nil). *Take a look at [this screenshot for an example](https://github.com/nimati/fishstick/blob/master/Images/ScreenShots/ScreenShot2.png)*.
 
--  **CustomImage (UIImage):** You can leave this image as ```nil``` or Give it a ```UIImage``` which will show at the top of the alert. *Take a look at [this screenshot for an example](https://github.com/nimati/FCAlertView/blob/master/Images/ScreenShots/ScreenShot4.png) for an example*. 
+-  **CustomImage (UIImage):** You can leave this image as ```nil``` or Give it a ```UIImage``` which will show at the top of the alert. *Take a look at [this screenshot for an example](https://github.com/nimati/fishstick/blob/master/Images/ScreenShots/ScreenShot4.png) for an example*. 
 
 - **DoneButtonTitle (NSString):** You can leave this as ```nil``` to show "Ok" as the dismiss button for the AlertView, or Give it an ```NSString```.
 
@@ -117,7 +117,7 @@ This method will also bring your alert to the front so that keyboard or any othe
 
 ### Adding Buttons With Action Blocks
 
-Alternatively, you can add buttons to FCAlertView with action block like so:
+Alternatively, you can add buttons to fishstick with action block like so:
 
 ```Objective-C
 [alert addButton:@"Button" withActionBlock:^{
@@ -135,11 +135,11 @@ Alternatively, you can add buttons to FCAlertView with action block like so:
 
 ## Extra Customizations 
 
-This section includes all the tiny details that you can customize your alert with, which makes FCAlertView very customizable. Or leave it as is and enjoy the simplicity. 
+This section includes all the tiny details that you can customize your alert with, which makes fishstick very customizable. Or leave it as is and enjoy the simplicity. 
 
 ### Color Scheme
 
-By default, FCAlertView doesn't include a color scheme, much like UIAlertView, but you can add one by adding this line:
+By default, fishstick doesn't include a color scheme, much like UIAlertView, but you can add one by adding this line:
 
 ```Objective-C
 alert.colorScheme = [UIColor colorWithRed:150.0f/255.0f green:150.0f/255.0f blue:150.0f/255.0f alpha:1.0];
@@ -151,9 +151,9 @@ If you add a custom image to your alert, it will be tinted with the color scheme
 alert.avoidCustomImageTint = YES; // Off by default
 ```
 
-FCAlertView also comes with a set of pre-made colors that you can use:
+fishstick also comes with a set of pre-made colors that you can use:
 
-![alt text](https://github.com/nimati/FCAlertView/blob/master/Images/FlatColors.png?raw=true "Flat Colors")
+![alt text](https://github.com/nimati/fishstick/blob/master/Images/FlatColors.png?raw=true "Flat Colors")
 
 #####*Credit goes to [flatuicolors.com](http://flatuicolors.com) for the Beautiful Palette of Flat Colors*
 
@@ -203,7 +203,7 @@ alert.secondButtonBackgroundColor = [UIColor blackColor];
 
 ### Rounded Corners
 
-Change the Rounding of the FCAlertView's corners as desired using:
+Change the Rounding of the fishstick's corners as desired using:
 
 ```Objective-C
 alert.cornerRadius = 4; // Replace 4 with your desired corner radius amount (Set to 0.1 if you don't want rounding)
@@ -212,7 +212,7 @@ alert.cornerRadius = 4; // Replace 4 with your desired corner radius amount (Set
 
 ### Alert Types
 
-FCAlertView comes with 6 pre-designed alert types: Success, Caution, Warning, Progress, Rating with Hearts, or Rating with Stars, simply add the one line after initializing FCAlertView.
+fishstick comes with 6 pre-designed alert types: Success, Caution, Warning, Progress, Rating with Hearts, or Rating with Stars, simply add the one line after initializing fishstick.
 
 #### Success
 
@@ -258,9 +258,9 @@ Turns your alert into a rating alert to allow users to rate using stars.
 }];
 ```
 
-### Dismissing FCAlertView
+### Dismissing fishstick
 
-There are multiple ways you can dismiss an FCAlertView
+There are multiple ways you can dismiss an fishstick
 
 #### Close on Outside Touch 
 
@@ -280,7 +280,7 @@ alert.autoHideSeconds = 5; // Replace 5 with the number of Seconds you'd like th
 
 #### Done Button or Any Custom Buttons
 
-All Buttons including the Done/Dismiss Button will make the FCAlertView dismiss.
+All Buttons including the Done/Dismiss Button will make the fishstick dismiss.
 
 #### Dismissing it yourself
 
@@ -400,21 +400,21 @@ Simply add a single textfield to your alert, by adding this line and get the ret
 
 To add methods for detecting actions on your buttons, do the following:
 
-First add ```FCAlertViewDelegate``` to your View Controller's ```@interface``` as such:
+First add ```fishstickDelegate``` to your View Controller's ```@interface``` as such:
 
 ```Objective-C
 #import <UIKit/UIKit.h>
-#import "FCAlertView.h"
+#import "fishstick.h"
 
-@interface ViewController : UIViewController <FCAlertViewDelegate>
+@interface ViewController : UIViewController <fishstickDelegate>
 
 @end
 ```
 
-Now add your FCAlertView with Buttons where you need to present it:
+Now add your fishstick with Buttons where you need to present it:
 
 ```Objective-C
-	FCAlertView *alert = [[FCAlertView alloc] init];
+	fishstick *alert = [[fishstick alloc] init];
 	
 	alert.delegate = self;
 
@@ -427,10 +427,10 @@ Now add your FCAlertView with Buttons where you need to present it:
 
 ```
 
-After adding your FCAlertView, you can detect button touches by adding this method to your class:
+After adding your fishstick, you can detect button touches by adding this method to your class:
 
 ```Objective-C
-- (void) FCAlertView:(FCAlertView *)alertView clickedButtonIndex:(NSInteger)index buttonTitle:(NSString *)title {
+- (void) fishstick:(fishstick *)alertView clickedButtonIndex:(NSInteger)index buttonTitle:(NSString *)title {
     if ([title isEqualToString:@"Button 1"]) { // Change "Button 1" to the title of your first button
         // Perform Action for Button 1
     }
@@ -446,50 +446,50 @@ After adding your FCAlertView, you can detect button touches by adding this meth
 If you'd also like to detect button touch for the Done/Dismiss button, simply add this method to your class:
 
 ```Objective-C
-- (void)FCAlertDoneButtonClicked:(FCAlertView *)alertView {
+- (void)FCAlertDoneButtonClicked:(fishstick *)alertView {
 	// Done Button was Pressed, Perform the Action you'd like here.
 }
 ```
 
 ## Other Helper Methods
 
-Make sure to add ```FCAlertViewDelegate``` to your View Controller's ```@interface``` as such:
+Make sure to add ```fishstickDelegate``` to your View Controller's ```@interface``` as such:
 
 ```Objective-C
 #import <UIKit/UIKit.h>
-#import "FCAlertView.h"
+#import "fishstick.h"
 
-@interface ViewController : UIViewController <FCAlertViewDelegate>
+@interface ViewController : UIViewController <fishstickDelegate>
 
 @end
 ```
 
-and setting the delegate of your FCAlertView, as such:
+and setting the delegate of your fishstick, as such:
 
 ```Objective-C
-  FCAlertView *alert = [[FCAlertView alloc] init];
+  fishstick *alert = [[fishstick alloc] init];
   alert.delegate = self;
 ```
 
-### Detect when FCAlertView has been dismissed
+### Detect when fishstick has been dismissed
 
 ```Objective-C
-- (void)FCAlertViewDismissed:(FCAlertView *)alertView {
-	// Your FCAlertView was Dismissed, Perform the Action you'd like here.
+- (void)fishstickDismissed:(fishstick *)alertView {
+	// Your fishstick was Dismissed, Perform the Action you'd like here.
 }
 ```
 
-### Detect when FCAlertView is about to present
+### Detect when fishstick is about to present
 
 ```Objective-C
-- (void)FCAlertViewWillAppear:(FCAlertView *)alertView {	
-	// Your FCAlertView will be Presented, Perform the Action you'd like here.
+- (void)fishstickWillAppear:(fishstick *)alertView {	
+	// Your fishstick will be Presented, Perform the Action you'd like here.
 }
 ```
 
 ## Future Customizations
 
-FCAlertView is an ongoing project with the goal of becoming the most used custom AlertView for iOS. Improvements and changes are on the way, and here are some of the things that are coming soon with it:
+fishstick is an ongoing project with the goal of becoming the most used custom AlertView for iOS. Improvements and changes are on the way, and here are some of the things that are coming soon with it:
 
 - Swift Friendly ✓
 - Adding TextFields ✓
@@ -503,17 +503,17 @@ FCAlertView is an ongoing project with the goal of becoming the most used custom
 - Improved Button Highlighting and Customizations ✓
 - Something Missing? Create a pull request or issue with your suggestion.
 
-About FCAlertView
+About fishstick
 -----------------
 
-FCAlertView is a fully customizable and beautifully designed AlertView. I designed FCAlertView because I've always wanted to have access to change the different attributes of the default UIAlertView. In terms of design, FCAlertView looks similar to the default AlertView, however, as you start customizing it for your specific need, you realize it can do a lot more while looking flat and sharp. 
+fishstick is a fully customizable and beautifully designed AlertView. I designed fishstick because I've always wanted to have access to change the different attributes of the default UIAlertView. In terms of design, fishstick looks similar to the default AlertView, however, as you start customizing it for your specific need, you realize it can do a lot more while looking flat and sharp. 
 
-FCAlertView lets you do things such as specify the number of buttons, the color scheme of the view, adding a small image to it, hide the view after a certain time, and more. A full description of how to customize FCAlertView to fit your alert can be found on http://github.com/nimati/FCAlertView.
+fishstick lets you do things such as specify the number of buttons, the color scheme of the view, adding a small image to it, hide the view after a certain time, and more. A full description of how to customize fishstick to fit your alert can be found on http://github.com/nimati/fishstick.
 
 The Vision for FC Libraries
 ---------------------------
 
-My goal is to create a set of different libraries, each targetting a certain UI element of iOS, with the goal to improve the design and add more customizations. As such, FCAlertView is a more Flat/Customizable AlertView. With this mindset, I'd like to create more FC libraries, such as FCActionSheet, FCNotification (for quick, in app alerts), FCPopoverView, FCGuideView (for guiding your users around your app). If you also have a suggestion for an FC Library, please open an issue and tell me about it.
+My goal is to create a set of different libraries, each targetting a certain UI element of iOS, with the goal to improve the design and add more customizations. As such, fishstick is a more Flat/Customizable AlertView. With this mindset, I'd like to create more FC libraries, such as FCActionSheet, FCNotification (for quick, in app alerts), FCPopoverView, FCGuideView (for guiding your users around your app). If you also have a suggestion for an FC Library, please open an issue and tell me about it.
 
 Ultimately, FCLibraries is here to improve the look and feel of your app for your end users. So all improvements and suggestions are welcome.
 
@@ -529,4 +529,4 @@ Credit for the Beautiful Icons go to [ionicons.com](http://ionicons.com).
 
 ### License
 
-FCAlertView is available under the MIT license. See the LICENSE file for more info.
+fishstick is available under the MIT license. See the LICENSE file for more info.
