@@ -17,7 +17,7 @@ fishstick is a Flat Customizable AlertView, written in Objective C
 ![BackgroundImage](https://github.com/nimati/fishstick/blob/master/Images/ScreenShots/ScreenShot5.png)
 ![BackgroundImage](https://github.com/nimati/fishstick/blob/master/Images/ScreenShots/ScreenShot6.png)
 
-# fishstick
+# Boost
 
 [1. Swift](https://github.com/nimati/fishstick#swift)<br />
 [2. Installation](https://github.com/nimati/fishstick#installation)<br />
