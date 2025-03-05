@@ -14,7 +14,7 @@
             buildForArchiving = "YES">
             <BuildableReference
                BuildableIdentifier = 'primary'
-               BlueprintIdentifier = 'DA82EA53D14B5337AB92889024AFEF63'
+               BlueprintIdentifier = 'DD0460046ACF8A381F75D6015478752E'
                BlueprintName = 'FCAlertView'
                ReferencedContainer = 'container:Pods.xcodeproj'
                BuildableName = 'FCAlertView.framework'>
